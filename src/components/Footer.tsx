@@ -1,9 +1,8 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { MailIcon, MapPinIcon, PhoneIcon } from 'lucide-react';
+import { MapPinIcon, PhoneIcon } from 'lucide-react';
 import {
   contactData,
-  mailLink,
   telLink,
   whatsappLink } from
 '../data/contactData';
@@ -87,35 +86,27 @@ export function Footer() {
                 <address className="not-italic leading-relaxed text-sage-100/85">
                   {contactData.companyName}
                   <br />
-                  {contactData.addressLines[0]}
+                  <span className="font-semibold text-sage">Registered Office:</span>{' '}
+                  {contactData.registeredOffice.addressLines.join(', ')}
                   <br />
-                  {contactData.addressLines[1]}
+                  <span className="font-semibold text-sage">Regional Office:</span>{' '}
+                  {contactData.regionalOffice.addressLines.join(', ')}
                 </address>
               </li>
-              <li className="flex gap-3">
+              {contactData.phones.map((phone) => (
+                <li key={phone} className="flex gap-3">
                 <PhoneIcon
                   className="mt-0.5 h-4 w-4 shrink-0 text-sage"
                   aria-hidden="true" />
                 
                 <a
-                  href={telLink}
+                  href={telLink(phone)}
                   className="transition-colors duration-200 ease-premium hover:text-ivory">
                   
-                  {contactData.phone}
+                  {phone}
                 </a>
-              </li>
-              <li className="flex gap-3">
-                <MailIcon
-                  className="mt-0.5 h-4 w-4 shrink-0 text-sage"
-                  aria-hidden="true" />
-                
-                <a
-                  href={mailLink}
-                  className="transition-colors duration-200 ease-premium hover:text-ivory">
-                  
-                  {contactData.email}
-                </a>
-              </li>
+                </li>
+              ))}
               <li className="flex gap-3">
                 <WhatsAppGlyph className="mt-0.5 h-4 w-4 shrink-0 text-sage" />
                 <a
@@ -128,15 +119,11 @@ export function Footer() {
                 </a>
               </li>
             </ul>
-            <p className="mt-5 border-l-2 border-gold/60 pl-3 text-[12px] leading-relaxed text-sage-100/60">
-              Demo placeholder contact details — to be replaced with verified
-              company information before production launch.
-            </p>
           </div>
         </div>
 
         <div className="mt-14 flex flex-col gap-3 border-t border-ivory/10 pt-7 text-[12.5px] text-sage-100/60 sm:flex-row sm:items-center sm:justify-between">
-          <p>© 2026 Bionextaa Life Science Pvt. Ltd. All Rights Reserved.</p>
+          <p>© 2026 Bionexta Life Sciences LLP. All Rights Reserved.</p>
           <p className="font-display uppercase tracking-overline">
             From Lab to Land. From Farm to Wellness.
           </p>

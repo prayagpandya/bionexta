@@ -24,7 +24,7 @@ export function CTASection({
           </div>
           <div className="flex flex-wrap gap-3 lg:justify-end">
             <Action to="/contact" variant="onDark">
-              Talk to Bionextaa
+              Talk to Bionexta
             </Action>
             <Action href={whatsappLink()} variant="quiet">
               WhatsApp Us

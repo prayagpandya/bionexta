@@ -52,9 +52,9 @@ export function Hero() {
           className="mt-8 max-w-2xl">
           
           <p className="text-[16px] leading-relaxed text-sage-100 sm:text-[18px]">
-            Bionextaa is building an integrated ecosystem connecting life
-            sciences, agriculture, technology, health, sustainability and rural
-            experiences.
+            Bionexta Life Sciences LLP is building an integrated ecosystem
+            connecting life sciences, agriculture, technology, health,
+            sustainability and rural experiences.
           </p>
           <p className="mt-4 text-[15px] leading-relaxed text-sage-100/80 sm:text-[16px]">
             Our goal is to create solutions that connect people, plants,
@@ -72,7 +72,7 @@ export function Hero() {
             Explore Our Divisions
           </Action>
           <Action to="/farmers-partners" variant="quiet" size="lg">
-            Partner With Bionextaa
+            Partner With Bionexta
           </Action>
         </motion.div>
       </div>

@@ -25,8 +25,8 @@ export function ContractFarming() {
   return (
     <>
       <Seo
-        title="Contract Farming | Farmer–Market Partnerships — Bionextaa"
-        description="Bionextaa contract farming connects farmers and markets through crop selection, farmer onboarding, crop planning, technical guidance, monitoring, quality management, aggregation and market linkage." />
+        title="Contract Farming | Farmer–Market Partnerships — Bionexta"
+        description="Bionexta contract farming connects farmers and markets through crop selection, farmer onboarding, crop planning, technical guidance, monitoring, quality management, aggregation and market linkage." />
       
       <PageHero
         eyebrow="Agriculture — Contract Farming"

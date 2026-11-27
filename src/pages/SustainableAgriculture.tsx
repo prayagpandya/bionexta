@@ -31,8 +31,8 @@ export function SustainableAgriculture() {
   return (
     <>
       <Seo
-        title="Sustainable & Climate-Smart Agriculture | Soil, Water & Resilience — Bionextaa"
-        description="Bionextaa's sustainable and climate-smart agriculture work balances productivity with soil health, water efficiency, biodiversity, agroforestry, resource efficiency, climate resilience and farmer economics." />
+        title="Sustainable & Climate-Smart Agriculture | Soil, Water & Resilience — Bionexta"
+        description="Bionexta's sustainable and climate-smart agriculture work balances productivity with soil health, water efficiency, biodiversity, agroforestry, resource efficiency, climate resilience and farmer economics." />
       
       <PageHero
         eyebrow="Sustainability — Sustainable & Climate-Smart Agriculture"

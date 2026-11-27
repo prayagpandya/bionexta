@@ -51,8 +51,8 @@ export function WellnessRetreats() {
   return (
     <>
       <Seo
-        title="Wellness Retreats | Farm Stays, Nature & Mindfulness — Bionextaa"
-        description="Bionextaa wellness retreats combine nature walks, farm-to-table experiences, mindfulness, yoga, meditation, Ayurvedic wellness experiences, healthy nutrition, gardening and digital detox." />
+        title="Wellness Retreats | Farm Stays, Nature & Mindfulness — Bionexta"
+        description="Bionexta wellness retreats combine nature walks, farm-to-table experiences, mindfulness, yoga, meditation, Ayurvedic wellness experiences, healthy nutrition, gardening and digital detox." />
       
       <PageHero
         eyebrow="Wellness — Retreats"
@@ -196,7 +196,7 @@ export function WellnessRetreats() {
                 <div className="mt-auto pt-8">
                   <Action
                   href={whatsappLink(
-                    `Hello Bionextaa, I would like details on the ${pack.name}.`
+                    `Hello Bionexta, I would like details on the ${pack.name}.`
                   )}
                   variant={pack.featured ? 'onDark' : 'secondary'}>
                   

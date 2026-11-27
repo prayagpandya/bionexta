@@ -23,8 +23,8 @@ export function Research() {
   return (
     <>
       <Seo
-        title="Research & Innovation | Biotechnology, Plant Science & Agri-AI — Bionextaa"
-        description="Bionextaa's research and innovation spans biotechnology, plant science, agricultural technology, agri-AI, nutraceutical science, sustainable agriculture, environmental innovation and wellness science." />
+        title="Research & Innovation | Biotechnology, Plant Science & Agri-AI — Bionexta"
+        description="Bionexta's research and innovation spans biotechnology, plant science, agricultural technology, agri-AI, nutraceutical science, sustainable agriculture, environmental innovation and wellness science." />
       
       <PageHero
         eyebrow="Research & Innovation"

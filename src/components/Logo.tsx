@@ -1,12 +1,8 @@
-import React from 'react';
 import { Link } from 'react-router-dom';
 import { twMerge } from 'tailwind-merge';
 
-/**
- * Typographic wordmark. No official logo asset was supplied with the source
- * content, so the brand is set in type rather than inventing a symbol.
- * Drop the official logo file in here when it is available.
- */
+const logoAsset = new URL('../assets/bionexta-logo.png', import.meta.url).href;
+
 export function Logo({
   tone = 'dark',
   className
@@ -21,37 +17,16 @@ export function Logo({
         'group inline-flex items-center gap-3 transition-opacity duration-200 ease-premium hover:opacity-85',
         className
       )}
-      aria-label="Bionextaa Life Science Pvt. Ltd. — Home">
-      
-      <span
-        aria-hidden="true"
-        className={twMerge(
-          'grid h-10 w-10 shrink-0 place-items-center border',
-          tone === 'dark' ?
-          'border-forest-800/25 bg-forest-800 text-ivory' :
-          'border-ivory/30 bg-ivory/10 text-ivory'
-        )}>
-        
-        <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none">
-          <path
-            d="M12 21V9"
-            stroke="currentColor"
-            strokeWidth="1.6"
-            strokeLinecap="round" />
-          
-          <path
-            d="M12 13c0-3.3 2.7-6 6-6 0 3.3-2.7 6-6 6Z"
-            stroke="currentColor"
-            strokeWidth="1.6"
-            strokeLinejoin="round" />
-          
-          <path
-            d="M12 11C12 7.7 9.3 5 6 5c0 3.3 2.7 6 6 6Z"
-            stroke="currentColor"
-            strokeWidth="1.6"
-            strokeLinejoin="round" />
-          
-        </svg>
+      aria-label="Bionexta Life Sciences LLP — Home">
+      <span className={twMerge('shrink-0', tone === 'light' && 'bg-white/95 p-1')}>
+        <img
+          src={logoAsset}
+          alt="Bionexta Life Sciences LLP Logo"
+          className={twMerge(
+            'h-9 w-auto max-w-[130px] object-contain sm:h-11',
+            tone === 'light' ? 'lg:h-14' : 'lg:h-[50px]'
+          )}
+        />
       </span>
       <span className="flex flex-col leading-none">
         <span
@@ -60,7 +35,7 @@ export function Logo({
             tone === 'dark' ? 'text-forest-900' : 'text-ivory'
           )}>
           
-          BIONEXTAA
+          BIONEXTA
         </span>
         <span
           className={twMerge(
@@ -68,7 +43,7 @@ export function Logo({
             tone === 'dark' ? 'text-warmgrey' : 'text-sage'
           )}>
           
-          Life Science Pvt. Ltd.
+          Life Sciences LLP
         </span>
       </span>
     </Link>);

@@ -18,8 +18,8 @@ export function Nutraceutical() {
   return (
     <>
       <Seo
-        title="Nutraceuticals | Functional Nutrition & Botanical Ingredients — Bionextaa"
-        description="Bionextaa's nutraceutical work focuses on plant-based ingredients, functional nutrition, botanical actives, natural bioactive compounds and nutrition-focused product development." />
+        title="Nutraceuticals | Functional Nutrition & Botanical Ingredients — Bionexta"
+        description="Bionexta's nutraceutical work focuses on plant-based ingredients, functional nutrition, botanical actives, natural bioactive compounds and nutrition-focused product development." />
       
       <PageHero
         eyebrow="Life Sciences — Nutraceuticals"
@@ -41,7 +41,7 @@ export function Nutraceutical() {
             <SectionHeading
               eyebrow="Focus"
               title="From Botanical Crop to Considered Nutrition."
-              intro="Because Bionextaa works upstream in agriculture, nutraceutical development can begin at the crop rather than at the ingredient catalogue." />
+              intro="Because Bionexta works upstream in agriculture, nutraceutical development can begin at the crop rather than at the ingredient catalogue." />
             
             <ListBlock
               className="mt-10"

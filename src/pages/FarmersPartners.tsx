@@ -13,8 +13,8 @@ export function FarmersPartners() {
   return (
     <>
       <Seo
-        title="Farmers & Partners | Partnership and Collaboration Opportunities — Bionextaa"
-        description="Partner with Bionextaa across farming, research, universities, pharmaceutical and nutraceutical companies, agri-tech, investment, wellness and hospitality, and sustainability organisations." />
+        title="Farmers & Partners | Partnership and Collaboration Opportunities — Bionexta"
+        description="Partner with Bionexta across farming, research, universities, pharmaceutical and nutraceutical companies, agri-tech, investment, wellness and hospitality, and sustainability organisations." />
       
       <PageHero
         eyebrow="Farmers & Partners"
@@ -36,7 +36,7 @@ export function FarmersPartners() {
             
             <div className="mt-9 flex flex-wrap gap-3">
               <Action to="/agriculture/contract-farming">
-                Join the Bionextaa Farm Network
+                Join the Bionexta Farm Network
               </Action>
               <Action to="/contact" variant="secondary">
                 Talk to Our Team
@@ -63,7 +63,7 @@ export function FarmersPartners() {
       <Section className="bg-offwhite">
         <SectionHeading
           eyebrow="Partnership Categories"
-          title="Eight Ways to Work With Bionextaa." />
+          title="Eight Ways to Work With Bionexta." />
         
         <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {partnerCategories.map((partner, index) =>
@@ -74,7 +74,7 @@ export function FarmersPartners() {
         </div>
         <Reveal delay={0.1} className="mt-12">
           <Action to="/contact" size="lg">
-            Partner With Bionextaa
+            Partner With Bionexta
           </Action>
         </Reveal>
       </Section>
@@ -88,7 +88,7 @@ export function FarmersPartners() {
         <Reveal delay={0.06} className="mt-12 overflow-x-auto">
           <table className="w-full min-w-[520px] border-collapse border border-forest-900/12 bg-ivory text-left">
             <caption className="sr-only">
-              Bionextaa divisions and the opportunity each represents
+              Bionexta divisions and the opportunity each represents
             </caption>
             <thead>
               <tr className="bg-forest-800 text-ivory">

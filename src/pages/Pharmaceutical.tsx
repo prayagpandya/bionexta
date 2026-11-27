@@ -18,8 +18,8 @@ export function Pharmaceutical() {
   return (
     <>
       <Seo
-        title="Pharmaceutical | Quality-Focused Healthcare Solutions — Bionextaa"
-        description="Bionextaa's pharmaceutical focus covers development, sourcing, distribution and collaboration of quality-focused pharmaceutical solutions, subject to applicable regulatory requirements." />
+        title="Pharmaceutical | Quality-Focused Healthcare Solutions — Bionexta"
+        description="Bionexta's pharmaceutical focus covers development, sourcing, distribution and collaboration of quality-focused pharmaceutical solutions, subject to applicable regulatory requirements." />
       
       <PageHero
         eyebrow="Life Sciences — Pharmaceutical"
@@ -41,7 +41,7 @@ export function Pharmaceutical() {
             <SectionHeading
               eyebrow="Areas of Focus"
               title="Where Healthcare Meets the Wider Ecosystem."
-              intro="The pharmaceutical division connects Bionextaa's scientific and agricultural capability with healthcare value chains, through collaboration rather than overstated claims." />
+              intro="The pharmaceutical division connects Bionexta's scientific and agricultural capability with healthcare value chains, through collaboration rather than overstated claims." />
             
             <ListBlock
               className="mt-10"

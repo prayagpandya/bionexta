@@ -41,8 +41,8 @@ export function AgriAI() {
   return (
     <>
       <Seo
-        title="Agri-AI & Precision Agriculture | Data-Driven Farming — Bionextaa"
-        description="Bionextaa explores Agri-AI and precision agriculture applications including crop monitoring, disease and stress detection, irrigation intelligence, yield estimation, weather intelligence, farm analytics and supply forecasting." />
+        title="Agri-AI & Precision Agriculture | Data-Driven Farming — Bionexta"
+        description="Bionexta explores Agri-AI and precision agriculture applications including crop monitoring, disease and stress detection, irrigation intelligence, yield estimation, weather intelligence, farm analytics and supply forecasting." />
       
       <PageHero
         eyebrow="Agriculture — Agri-AI"

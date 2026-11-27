@@ -23,12 +23,12 @@ export function About() {
   return (
     <>
       <Seo
-        title="About Bionextaa Life Science Pvt. Ltd. | Diversified Life Science & Sustainable Innovation"
-        description="Bionextaa Life Science Pvt. Ltd. is a diversified life-science and sustainable innovation company working across biotechnology, agriculture, pharmaceutical, nutraceutical, agri-tech, environmental initiatives and wellness experiences." />
+        title="About Bionexta Life Sciences LLP | Diversified Life Science & Sustainable Innovation"
+        description="Bionexta Life Sciences LLP is a diversified life-science and sustainable innovation company working across biotechnology, agriculture, pharmaceutical, nutraceutical, agri-tech, environmental initiatives and wellness experiences." />
       
       <PageHero
         eyebrow={taglines.innovating}
-        title="About Bionextaa Life Science Pvt. Ltd."
+        title="About Bionexta Life Sciences LLP"
         intro="A diversified life-science and sustainable innovation company working where biology, agriculture, technology and human wellbeing meet."
         image={images.sustainability}
         imageAlt="Aerial view of an agroforestry landscape with young trees intercropped between green fields"
@@ -41,7 +41,7 @@ export function About() {
             <SectionHeading
               eyebrow="Who We Are"
               title="One Company Working Across Connected Sectors."
-              intro="Bionextaa operates across biotechnology, agriculture, pharmaceutical, nutraceutical, agri-tech, environmental initiatives and wellness experiences — deliberately structured as one ecosystem rather than a set of separate ventures." />
+              intro="Bionexta operates across biotechnology, agriculture, pharmaceutical, nutraceutical, agri-tech, environmental initiatives and wellness experiences — deliberately structured as one ecosystem rather than a set of separate ventures." />
             
             <p className="mt-6 max-w-xl text-[15.5px] leading-relaxed text-graphite">
               The company's work begins with scientific understanding of plants,
@@ -90,7 +90,7 @@ export function About() {
               )}
             </ul>
             <Callout className="mt-10">
-              Bionextaa presents its divisions as an interconnected value chain.
+              Bionexta presents its divisions as an interconnected value chain.
               Descriptions on this website reflect the company's areas of work,
               intent and capability focus, and do not represent approvals,
               certifications or completed commercial deployments.

@@ -12,13 +12,13 @@ export function LifeSciences() {
   return (
     <>
       <Seo
-        title="Life Sciences | Biotechnology, Pharmaceutical & Nutraceutical — Bionextaa"
-        description="Bionextaa's life-science work spans agricultural biotechnology, quality-focused pharmaceutical collaboration and nutraceutical formulation built on plant-based and botanical ingredients." />
+        title="Life Sciences | Biotechnology, Pharmaceutical & Nutraceutical — Bionexta"
+        description="Bionexta's life-science work spans agricultural biotechnology, quality-focused pharmaceutical collaboration and nutraceutical formulation built on plant-based and botanical ingredients." />
       
       <PageHero
         eyebrow="Life Sciences"
         title="The Science Beneath Everything We Do."
-        intro="Biotechnology, pharmaceutical and nutraceutical work form the scientific foundation of the Bionextaa ecosystem — and the reason our agriculture, technology and wellness divisions can work together."
+        intro="Biotechnology, pharmaceutical and nutraceutical work form the scientific foundation of the Bionexta ecosystem — and the reason our agriculture, technology and wellness divisions can work together."
         image={images.lab}
         imageAlt="Plant tissue-culture vessels with green seedlings on laboratory shelving"
         tint="teal"

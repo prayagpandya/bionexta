@@ -23,8 +23,8 @@ export function Biotechnology() {
   return (
     <>
       <Seo
-        title="Biotechnology | Agricultural Biotechnology & Plant Science — Bionextaa"
-        description="Bionextaa's biotechnology work covers agricultural biotechnology, plant science, microbial biotechnology, bio-input development, R&D and biotechnology-driven agricultural innovation." />
+        title="Biotechnology | Agricultural Biotechnology & Plant Science — Bionexta"
+        description="Bionexta's biotechnology work covers agricultural biotechnology, plant science, microbial biotechnology, bio-input development, R&D and biotechnology-driven agricultural innovation." />
       
       <PageHero
         eyebrow="Life Sciences — Biotechnology"
@@ -46,7 +46,7 @@ export function Biotechnology() {
             <SectionHeading
               eyebrow="Focus Areas"
               title="Scientific Work With a Field Destination."
-              intro="Biotechnology at Bionextaa is directed at agriculture: what grows, how it grows, and what it takes from the environment in the process." />
+              intro="Biotechnology at Bionexta is directed at agriculture: what grows, how it grows, and what it takes from the environment in the process." />
             
             <ListBlock
               className="mt-10"

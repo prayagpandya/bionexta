@@ -27,8 +27,8 @@ export function AgriSolutions() {
   return (
     <>
       <Seo
-        title="Agri Solutions | Practical Farm Productivity & Sustainability Support — Bionextaa"
-        description="Bionextaa agri solutions cover soil assessment, crop planning, irrigation optimisation, farm management, biological agriculture, crop monitoring, plant nutrition, soil health, post-harvest planning, farmer training and digital agriculture." />
+        title="Agri Solutions | Practical Farm Productivity & Sustainability Support — Bionexta"
+        description="Bionexta agri solutions cover soil assessment, crop planning, irrigation optimisation, farm management, biological agriculture, crop monitoring, plant nutrition, soil health, post-harvest planning, farmer training and digital agriculture." />
       
       <PageHero
         eyebrow="Agriculture — Agri Solutions"

@@ -41,8 +41,8 @@ export function Home() {
   return (
     <>
       <Seo
-        title="Bionextaa Life Science Pvt. Ltd. | Biotechnology, Agriculture, Pharma & Agri Solutions"
-        description="Bionextaa Life Science Pvt. Ltd. integrates biotechnology, agriculture, pharmaceutical and nutraceutical innovation with contract farming, agri solutions, agri-AI, sustainable agriculture, environmental initiatives, wellness retreats and agricultural tourism."
+        title="Bionexta Life Sciences LLP | Biotechnology, Agriculture, Pharma & Agri Solutions"
+        description="Bionexta Life Sciences LLP integrates biotechnology, agriculture, pharmaceutical and nutraceutical innovation with contract farming, agri solutions, agri-AI, sustainable agriculture, environmental initiatives, wellness retreats and agricultural tourism."
         keywords={[
         'Biotechnology',
         'Agricultural Biotechnology',
@@ -81,7 +81,7 @@ export function Home() {
             </Reveal>
             <Reveal delay={0.1} className="mt-9">
               <Action to="/about" variant="secondary">
-                About Bionextaa
+                About Bionexta
               </Action>
             </Reveal>
           </div>
@@ -111,7 +111,7 @@ export function Home() {
         <SectionHeading
           eyebrow="Business Ecosystem"
           title="One Integrated Ecosystem"
-          intro="Bionextaa is not ten unrelated businesses. Each division exists because it strengthens the others — from laboratory research through to the land, the market and the people who visit it." />
+          intro="Bionexta is not ten unrelated businesses. Each division exists because it strengthens the others — from laboratory research through to the land, the market and the people who visit it." />
         
         <div className="mt-14">
           <EcosystemDiagram />
@@ -197,7 +197,7 @@ export function Home() {
       {/* WHY BIONEXTAA */}
       <Section className="bg-mist">
         <SectionHeading
-          eyebrow="Why Bionextaa"
+          eyebrow="Why Bionexta"
           title="One Company. Multiple Connected Opportunities."
           intro="Integration is the point. Research informs agronomy, agronomy generates data, data improves sustainability outcomes, and those outcomes shape nutrition, health and experience." />
         
@@ -241,14 +241,14 @@ export function Home() {
               intro="Farmers are not just suppliers. They are partners." />
             
             <p className="mt-6 max-w-xl text-[15.5px] leading-relaxed text-graphite">
-              Through the Bionextaa network, farm partners can access
+              Through the Bionexta network, farm partners can access
               agricultural knowledge, crop planning, technology, data, market
               information, production opportunities, training and quality
               systems.
             </p>
             <div className="mt-9 flex flex-wrap gap-3">
               <Action to="/agriculture/contract-farming">
-                Join the Bionextaa Farm Network
+                Join the Bionexta Farm Network
               </Action>
               <Action to="/farmers-partners" variant="secondary">
                 Partnership Opportunities

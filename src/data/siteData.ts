@@ -1,5 +1,5 @@
 export const images = {
-  hero: "/fbea2dba-3908-447d-838c-ebaf9867cdb7.jpg",
+  hero: "/bionexta-home-hero.png",
   lab: "/dbc0f233-4a59-4db0-a774-281f79d2667e.jpg",
   farmer: "/7cc42746-93d2-47a5-9a55-35bbe15ef16c.jpg",
 

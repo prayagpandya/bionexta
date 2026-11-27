@@ -30,8 +30,8 @@ export function KnowledgeCentre() {
   return (
     <>
       <Seo
-        title="Knowledge Centre | Agriculture, Biotechnology & Sustainability Topics — Bionextaa"
-        description="Explanatory topics from Bionextaa across contract farming, sustainable and precision agriculture, agricultural biotechnology, nutraceuticals, environmental credits and farm wellness." />
+        title="Knowledge Centre | Agriculture, Biotechnology & Sustainability Topics — Bionexta"
+        description="Explanatory topics from Bionexta across contract farming, sustainable and precision agriculture, agricultural biotechnology, nutraceuticals, environmental credits and farm wellness." />
       
       <PageHero
         eyebrow="Knowledge Centre"

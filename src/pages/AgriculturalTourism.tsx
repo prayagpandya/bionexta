@@ -56,8 +56,8 @@ export function AgriculturalTourism() {
   return (
     <>
       <Seo
-        title="Agricultural Tourism | Farm Tours, School Visits & Corporate Farm Days — Bionextaa"
-        description="Bionextaa agricultural tourism offers farm tours, crop-to-table experiences, harvest activities, medicinal plant gardens, farmer interaction, nature walks, farming workshops, agricultural education, school tours and corporate farm experiences." />
+        title="Agricultural Tourism | Farm Tours, School Visits & Corporate Farm Days — Bionexta"
+        description="Bionexta agricultural tourism offers farm tours, crop-to-table experiences, harvest activities, medicinal plant gardens, farmer interaction, nature walks, farming workshops, agricultural education, school tours and corporate farm experiences." />
       
       <PageHero
         eyebrow="Wellness — Agricultural Tourism"

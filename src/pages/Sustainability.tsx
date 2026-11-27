@@ -24,8 +24,8 @@ export function Sustainability() {
   return (
     <>
       <Seo
-        title="Sustainability | Agroforestry, Soil Carbon & Environmental Initiatives — Bionextaa"
-        description="Bionextaa's sustainability work spans agroforestry, tree plantation, soil carbon, regenerative agriculture, biodiversity, ecological restoration, environmental monitoring, carbon-related projects and sustainability reporting." />
+        title="Sustainability | Agroforestry, Soil Carbon & Environmental Initiatives — Bionexta"
+        description="Bionexta's sustainability work spans agroforestry, tree plantation, soil carbon, regenerative agriculture, biodiversity, ecological restoration, environmental monitoring, carbon-related projects and sustainability reporting." />
       
       <PageHero
         eyebrow="Sustainability"

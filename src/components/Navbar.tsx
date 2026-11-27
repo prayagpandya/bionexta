@@ -7,18 +7,10 @@ import { Action } from './Action';
 import { Logo } from './Logo';
 
 export function Navbar() {
-  const [scrolled, setScrolled] = useState(false);
   const [openMenu, setOpenMenu] = useState<string | null>(null);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [mobileGroup, setMobileGroup] = useState<string | null>(null);
   const location = useLocation();
-
-  useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 24);
-    onScroll();
-    window.addEventListener('scroll', onScroll, { passive: true });
-    return () => window.removeEventListener('scroll', onScroll);
-  }, []);
 
   useEffect(() => {
     setMobileOpen(false);
@@ -32,8 +24,7 @@ export function Navbar() {
     };
   }, [mobileOpen]);
 
-  const solid = scrolled || mobileOpen;
-  const desktopItems = navigation.filter((item) => item.label !== 'Home');
+  const desktopItems = navigation;
 
   return (
     <div
@@ -131,12 +122,19 @@ export function Navbar() {
         </nav>
 
         <div className="hidden items-center lg:flex">
-          <Action
-            to="/contact"
-            variant="secondary"
-            className="hidden xl:inline-flex !bg-white !text-forest-900 !border-forest-900 hover:!bg-forest-100">
-            Talk to Our Team
-          </Action>
+          <div className="hidden items-center gap-2 xl:flex">
+            <Action to="/farmers-partners" size="md" className="px-4">
+              Partner With Bionexta
+            </Action>
+            <Action
+              to="/contact"
+              variant="secondary"
+              size="md"
+              className="px-4"
+            >
+              Talk to Our Team
+            </Action>
+          </div>
         </div>
 
         <button
@@ -223,6 +221,14 @@ export function Navbar() {
             )}
             </ul>
           </nav>
+          <div className="mt-6 grid gap-3">
+            <Action to="/farmers-partners" size="lg">
+              Partner With Bionexta
+            </Action>
+            <Action to="/contact" variant="secondary" size="lg">
+              Talk to Our Team
+            </Action>
+          </div>
         </div> :
       null}
     </div>);

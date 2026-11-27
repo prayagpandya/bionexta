@@ -34,8 +34,8 @@ export function AgriProduction() {
   return (
     <>
       <Seo
-        title="Agri Production | From Seed to Harvest — Bionextaa"
-        description="Bionextaa agri production covers land assessment, crop planning, input planning, cultivation, crop monitoring, harvest management, post-harvest handling and market linkage." />
+        title="Agri Production | From Seed to Harvest — Bionexta"
+        description="Bionexta agri production covers land assessment, crop planning, input planning, cultivation, crop monitoring, harvest management, post-harvest handling and market linkage." />
       
       <PageHero
         eyebrow="Agriculture — Agri Production"

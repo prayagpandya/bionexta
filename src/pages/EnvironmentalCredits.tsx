@@ -12,8 +12,8 @@ export function EnvironmentalCredits() {
   return (
     <>
       <Seo
-        title="O₂ / Environmental Credits | Measurement, Reporting & Verification — Bionextaa"
-        description="Bionextaa approaches environmental credits through recognised methodologies, measurement, reporting and verification, and describes oxygen-related work as an emerging environmental innovation concept." />
+        title="O₂ / Environmental Credits | Measurement, Reporting & Verification — Bionexta"
+        description="Bionexta approaches environmental credits through recognised methodologies, measurement, reporting and verification, and describes oxygen-related work as an emerging environmental innovation concept." />
       
       <PageHero
         eyebrow="Sustainability — O₂ / Environmental Credits"
@@ -44,7 +44,7 @@ export function EnvironmentalCredits() {
               methodology, measurement and reporting.
             </p>
             <Callout className="mt-9" tone="compliance">
-              Bionextaa does not sell oxygen credits and makes no commercial
+              Bionexta does not sell oxygen credits and makes no commercial
               oxygen-credit claims. Any environmental-credit mechanism must be
               supported by an appropriate recognised methodology and
               verification framework before being presented as an actual

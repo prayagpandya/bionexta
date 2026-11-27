@@ -11,8 +11,8 @@ export function Wellness() {
   return (
     <>
       <Seo
-        title="Wellness | Farm Wellness Retreats & Agricultural Tourism — Bionextaa"
-        description="Bionextaa's wellness division brings people into agriculture through farm wellness retreats, nature experiences, farm-to-table meals, mindfulness and agricultural tourism." />
+        title="Wellness | Farm Wellness Retreats & Agricultural Tourism — Bionexta"
+        description="Bionexta's wellness division brings people into agriculture through farm wellness retreats, nature experiences, farm-to-table meals, mindfulness and agricultural tourism." />
       
       <PageHero
         eyebrow="Wellness & Experience"
@@ -33,7 +33,7 @@ export function Wellness() {
           
           <Reveal delay={0.05} className="border-l-2 border-earth pl-6 lg:pl-8">
             <p className="text-[15.5px] leading-relaxed text-graphite">
-              Bionextaa's retreats and tourism programmes are built on the same
+              Bionexta's retreats and tourism programmes are built on the same
               land, crops and people as the rest of the company. Visitors are
               not shown a set: they are shown agriculture as it actually
               happens, with time and quiet built in.

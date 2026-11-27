@@ -12,7 +12,7 @@ export type NavItem = {
 
 export const navigation: NavItem[] = [
 { label: 'Home', to: '/' },
-{ label: 'About', to: '/about' },
+{ label: 'About Bionexta', to: '/about' },
 {
   label: 'Life Sciences',
   to: '/life-sciences',

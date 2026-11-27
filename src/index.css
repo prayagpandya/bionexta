@@ -15,7 +15,7 @@ html {
 }
 
 body {
-  min-width: 100vw;
+  min-width: 320px;
   min-height: 100vh;
   margin: 0;
   background-color: #fbf8f1;

@@ -74,13 +74,13 @@ export function Agriculture() {
   return (
     <>
       <Seo
-        title="Agriculture | Contract Farming, Agri Production & Agri Solutions — Bionextaa"
-        description="Bionextaa's agriculture ecosystem spans contract farming, agri production, agri solutions, agri-AI, sustainable agriculture, farm management, crop planning and agricultural tourism." />
+        title="Agriculture | Contract Farming, Agri Production & Agri Solutions — Bionexta"
+        description="Bionexta's agriculture ecosystem spans contract farming, agri production, agri solutions, agri-AI, sustainable agriculture, farm management, crop planning and agricultural tourism." />
       
       <PageHero
         eyebrow="Agriculture"
         title="Growing More Than Crops."
-        intro="Agriculture at Bionextaa is a partnership between farmers, science, technology, markets and sustainability — each one weaker without the others."
+        intro="Agriculture at Bionexta is a partnership between farmers, science, technology, markets and sustainability — each one weaker without the others."
         image={images.hero}
         imageAlt="Rows of green crops in a large field at sunrise with mist over the land"
         tint="olive"
