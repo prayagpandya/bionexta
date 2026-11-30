@@ -1,4 +1,5 @@
 import React from 'react';
+import { ClipboardList, Eye, Search, Sprout, TrendingUp } from 'lucide-react';
 import { Seo } from '../components/Seo';
 import { PageHero } from '../components/PageHero';
 import { Section, SectionHeading } from '../components/SectionHeading';
@@ -48,16 +49,17 @@ export function AgriSolutions() {
         <SectionHeading
           eyebrow="Our Approach"
           title="Diagnose → Plan → Implement → Monitor → Improve"
+          titleClassName="text-[clamp(1.25rem,2.6vw,2.125rem)] sm:text-[clamp(1.25rem,2.6vw,2.125rem)] lg:text-[clamp(1.25rem,2.6vw,2.125rem)] lg:whitespace-nowrap"
           intro="The same loop is applied whether the question is soil, water, nutrition or market timing." />
         
         <ProcessSteps
           className="mt-12 lg:grid-cols-5"
           steps={[
-          { title: 'Diagnose', text: 'Establish what is actually limiting the crop.' },
-          { title: 'Plan', text: 'Agree a specific, sequenced intervention.' },
-          { title: 'Implement', text: 'Support the farm through execution.' },
-          { title: 'Monitor', text: 'Observe response in the field, not on paper.' },
-          { title: 'Improve', text: 'Adjust the plan for the next stage or season.' }]
+          { title: 'Diagnose', text: 'Establish what is actually limiting the crop.', icon: Search },
+          { title: 'Plan', text: 'Agree a specific, sequenced intervention.', icon: ClipboardList },
+          { title: 'Implement', text: 'Support the farm through execution.', icon: Sprout },
+          { title: 'Monitor', text: 'Observe response in the field, not on paper.', icon: Eye },
+          { title: 'Improve', text: 'Adjust the plan for the next stage or season.', icon: TrendingUp }]
           } />
         
       </Section>

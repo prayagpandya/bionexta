@@ -85,13 +85,13 @@ export function Pharmaceutical() {
           title="What This Page Does and Does Not Say." />
         
         <div className="mt-10 grid gap-6 lg:grid-cols-2">
-          <Callout tone="compliance">
+          <Callout tone="compliance" className="text-[16px]">
             All pharmaceutical-related activity operates within applicable
             regulatory, manufacturing, quality and safety requirements. Any
             product, formulation or distribution activity is undertaken only in
             accordance with those requirements.
           </Callout>
-          <Callout>
+          <Callout className="text-[16px]">
             This website does not name medicines or products, and does not
             assert certifications, approvals, licences, manufacturing
             facilities, clinical trials or clinical outcomes. Verified

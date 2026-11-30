@@ -1,29 +1,46 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { twMerge } from 'tailwind-merge';
+import {
+  ArrowRight,
+  Compass,
+  Cpu,
+  FlaskConical,
+  Leaf,
+  Sprout
+} from 'lucide-react';
+import type { LucideIcon } from 'lucide-react';
 import { ecosystem } from '../data/siteData';
 import { Reveal } from './Reveal';
 
-const accents: Record<string, {rule: string;dot: string;label: string;}> = {
-  forest: { rule: 'bg-forest-700', dot: 'bg-forest-700', label: 'text-forest-700' },
-  olive: { rule: 'bg-olive', dot: 'bg-olive', label: 'text-olive' },
-  teal: { rule: 'bg-teal', dot: 'bg-teal', label: 'text-teal' },
-  gold: { rule: 'bg-gold', dot: 'bg-gold', label: 'text-gold' },
+const accents: Record<string, {label: string;signal: string;}> = {
+  forest: { label: 'text-forest-700', signal: 'bg-forest-700/10 text-forest-700' },
+  olive: { label: 'text-olive', signal: 'bg-olive/10 text-olive' },
+  teal: { label: 'text-teal', signal: 'bg-teal/10 text-teal' },
+  gold: { label: 'text-gold', signal: 'bg-gold/10 text-gold' },
   terracotta: {
-    rule: 'bg-terracotta',
-    dot: 'bg-terracotta',
-    label: 'text-terracotta'
+    label: 'text-terracotta',
+    signal: 'bg-terracotta/10 text-terracotta'
   }
+};
+
+const signals: Record<string, LucideIcon> = {
+  science: FlaskConical,
+  agriculture: Sprout,
+  technology: Cpu,
+  sustainability: Leaf,
+  experience: Compass
 };
 
 export function EcosystemDiagram() {
   return (
     <div>
       <Reveal className="relative">
-        <div className="absolute left-0 right-0 top-[7px] hidden h-px bg-forest-900/15 lg:block" />
+        <div className="absolute left-0 right-0 top-5 hidden h-px bg-forest-900/15 lg:block" />
         <ol className="grid gap-10 lg:grid-cols-5 lg:gap-6">
           {ecosystem.map((group, index) => {
             const accent = accents[group.accent];
+            const SignalIcon = signals[group.id];
             return (
               <Reveal
                 as="li"
@@ -34,13 +51,20 @@ export function EcosystemDiagram() {
                 <span
                   aria-hidden="true"
                   className={twMerge(
-                    'relative z-10 block h-3.5 w-3.5 rounded-full ring-4 ring-ivory',
-                    accent.dot
-                  )} />
+                    'relative z-10 grid h-10 w-10 place-items-center rounded-full ring-4 ring-ivory',
+                    accent.signal
+                  )}>
+                  <SignalIcon className="h-5 w-5" />
+                </span>
+                {index < ecosystem.length - 1 ?
+                <ArrowRight
+                  aria-hidden="true"
+                  className="absolute -right-4 top-[13px] hidden h-4 w-4 text-warmgrey/60 lg:block" /> :
+                null}
                 
                 <h3
                   className={twMerge(
-                    'mt-6 font-display text-[11px] font-bold uppercase tracking-overline',
+                    'mt-5 font-display text-[11px] font-bold uppercase tracking-overline',
                     accent.label
                   )}>
                   

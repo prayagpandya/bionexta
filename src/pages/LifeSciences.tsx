@@ -60,6 +60,7 @@ export function LifeSciences() {
         <SectionHeading
           eyebrow="How Science Moves"
           title="Research → Validate → Develop → Scale → Implement"
+          titleClassName="text-[clamp(1.25rem,2.6vw,2.125rem)] sm:text-[clamp(1.25rem,2.6vw,2.125rem)] lg:text-[clamp(1.25rem,2.6vw,2.125rem)] lg:whitespace-nowrap"
           intro="A consistent scientific pathway is applied across divisions, so that work does not stop at the laboratory bench." />
         
         <ProcessSteps

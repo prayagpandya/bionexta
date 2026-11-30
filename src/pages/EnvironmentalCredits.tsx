@@ -71,6 +71,7 @@ export function EnvironmentalCredits() {
         <SectionHeading
           eyebrow="How Credible Credits Work"
           title="Methodology → Measurement → Reporting → Verification"
+          titleClassName="text-[clamp(1.25rem,2.6vw,2.125rem)] sm:text-[clamp(1.25rem,2.6vw,2.125rem)] lg:text-[clamp(1.25rem,2.6vw,2.125rem)] lg:whitespace-nowrap"
           intro="Environmental credit projects only mean something when each of these four stages can withstand external scrutiny." />
         
         <ProcessSteps

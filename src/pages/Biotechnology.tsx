@@ -80,6 +80,7 @@ export function Biotechnology() {
         <SectionHeading
           eyebrow="Development Pathway"
           title="Research → Validate → Develop → Scale → Implement"
+          titleClassName="text-[clamp(1.25rem,2.6vw,2.125rem)] sm:text-[clamp(1.25rem,2.6vw,2.125rem)] lg:text-[clamp(1.25rem,2.6vw,2.125rem)] lg:whitespace-nowrap"
           intro="Nothing moves forward on promise alone. Each stage has to hold up before the next one begins."
           tone="light" />
         

@@ -1,8 +1,10 @@
 import React from 'react';
 import { twMerge } from 'tailwind-merge';
+import { ArrowRight } from 'lucide-react';
+import type { LucideIcon } from 'lucide-react';
 import { Reveal } from './Reveal';
 
-type Step = {title: string;text?: string;};
+type Step = {title: string;text?: string;icon?: LucideIcon;};
 
 type ProcessStepsProps = {
   steps: Step[];
@@ -90,22 +92,37 @@ export function ProcessSteps({
           tone === 'light' ? 'bg-offwhite' : 'bg-forest-700'
         )}>
         
-          <span
+          <div
           className={twMerge(
-            'font-display text-[11px] font-bold uppercase tracking-overline',
+            'flex items-center justify-between font-display text-[11px] font-bold uppercase tracking-overline',
             tone === 'light' ? 'text-olive' : 'text-sage'
           )}>
-          
-            Step {String(index + 1).padStart(2, '0')}
-          </span>
-          <h3
-          className={twMerge(
-            'mt-4 font-display text-[16.5px] font-bold leading-snug',
-            tone === 'light' ? 'text-forest-900' : 'text-ivory'
-          )}>
-          
-            {step.title}
-          </h3>
+            <span>Step {String(index + 1).padStart(2, '0')}</span>
+            {index < steps.length - 1 ?
+            <ArrowRight aria-hidden="true" className="h-3.5 w-3.5 opacity-60" /> :
+            null}
+          </div>
+          <div className="mt-4 flex items-center gap-3">
+            {step.icon ?
+            <span
+              aria-hidden="true"
+              className={twMerge(
+                'grid h-9 w-9 shrink-0 place-items-center rounded-full',
+                tone === 'light' ?
+                'bg-forest-800/10 text-forest-800' :
+                'bg-ivory/10 text-sage'
+              )}>
+              <step.icon className="h-5 w-5" />
+            </span> :
+            null}
+            <h3
+              className={twMerge(
+                'font-display text-[16.5px] font-bold leading-snug',
+                tone === 'light' ? 'text-forest-900' : 'text-ivory'
+              )}>
+              {step.title}
+            </h3>
+          </div>
           {step.text ?
         <p
           className={twMerge(

@@ -64,6 +64,7 @@ export function Research() {
         <SectionHeading
           eyebrow="Research Journey"
           title="Idea → Research → Validation → Pilot → Field Application → Scaling"
+          titleClassName="text-[clamp(1.25rem,2.6vw,2.125rem)] sm:text-[clamp(1.25rem,2.6vw,2.125rem)] lg:text-[clamp(1.25rem,2.6vw,2.125rem)] lg:whitespace-nowrap"
           intro="Each stage is a filter. Work that cannot survive validation does not reach a farm."
           tone="light" />
         

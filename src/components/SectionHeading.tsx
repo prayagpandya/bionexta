@@ -9,6 +9,7 @@ type SectionHeadingProps = {
   align?: 'left' | 'center';
   tone?: 'dark' | 'light';
   className?: string;
+  titleClassName?: string;
   level?: 'h2' | 'h3';
 };
 
@@ -19,6 +20,7 @@ export function SectionHeading({
   align = 'left',
   tone = 'dark',
   className,
+  titleClassName,
   level = 'h2'
 }: SectionHeadingProps) {
   const Tag = level;
@@ -46,7 +48,8 @@ export function SectionHeading({
           level === 'h2' ?
           'text-[30px] sm:text-[40px] lg:text-[46px]' :
           'text-[24px] sm:text-[30px]',
-          tone === 'dark' ? 'text-forest-900' : 'text-ivory'
+          tone === 'dark' ? 'text-forest-900' : 'text-ivory',
+          titleClassName
         )}>
         
         {title}

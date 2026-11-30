@@ -23,7 +23,7 @@ export function Hero() {
       
       <div
         aria-hidden="true"
-        className="absolute inset-0 bg-forest-900/70 lg:bg-gradient-to-r lg:from-forest-900/95 lg:via-forest-900/75 lg:to-forest-900/25" />
+        className="absolute inset-0 bg-forest-900/60 lg:bg-gradient-to-r lg:from-forest-900/80 lg:via-forest-900/60 lg:to-forest-900/20" />
       
       <div className="relative mx-auto max-w-content px-5 pb-16 pt-32 sm:px-8 sm:pb-24 sm:pt-40 lg:pb-28 lg:pt-52">
         <motion.p
