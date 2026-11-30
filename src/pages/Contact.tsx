@@ -18,8 +18,8 @@ export function Contact() {
   return (
     <>
       <Seo
-        title="Contact Bionexta Life Sciences LLP | Partnerships, Farming & Enquiries"
-        description="Contact Bionexta Life Sciences LLP to explore collaboration across biotechnology, agriculture, contract farming, agri solutions, agri-AI, pharma, nutraceuticals, environmental initiatives, wellness retreats and agricultural tourism." />
+        title="Contact Bionexta | GROVA VENTURES LLP | Partnerships, Farming & Enquiries"
+        description="Contact Bionexta | GROVA VENTURES LLP to explore collaboration across biotechnology, agriculture, contract farming, agri solutions, agri-AI, pharma, nutraceuticals, environmental initiatives, wellness retreats and agricultural tourism." />
       
       <PageHero
         eyebrow="Contact"

@@ -18,7 +18,7 @@ export function FarmersPartners() {
       
       <PageHero
         eyebrow="Farmers & Partners"
-        title="Let's Build the Next Generation of Life Science & Agriculture Together."
+        title="Let's Build the Next Generation of Science & Agriculture Together."
         intro="Farmers are not just suppliers. They are partners — and the same principle applies to every organisation we work with."
         image={images.farmer}
         imageAlt="A farmer's hands holding dark soil with a young seedling"

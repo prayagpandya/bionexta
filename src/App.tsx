@@ -1,5 +1,5 @@
 import React from 'react';
-import { BrowserRouter, Route, Routes } from 'react-router-dom';
+import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
 import { Layout } from './components/Layout';
 import { Home } from './pages/Home';
 import { About } from './pages/About';
@@ -30,18 +30,29 @@ export function App() {
         <Route element={<Layout />}>
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<About />} />
-          <Route path="/life-sciences" element={<LifeSciences />} />
+          <Route path="/science-innovation" element={<LifeSciences />} />
           <Route
-            path="/life-sciences/biotechnology"
+            path="/science-innovation/biotechnology"
             element={<Biotechnology />} />
-          
           <Route
-            path="/life-sciences/pharmaceutical"
+            path="/science-innovation/pharmaceutical"
             element={<Pharmaceutical />} />
           
           <Route
-            path="/life-sciences/nutraceuticals"
+            path="/science-innovation/nutraceuticals"
             element={<Nutraceutical />} />
+          <Route
+            path="/life-sciences"
+            element={<Navigate to="/science-innovation" replace />} />
+          <Route
+            path="/life-sciences/biotechnology"
+            element={<Navigate to="/science-innovation/biotechnology" replace />} />
+          <Route
+            path="/life-sciences/pharmaceutical"
+            element={<Navigate to="/science-innovation/pharmaceutical" replace />} />
+          <Route
+            path="/life-sciences/nutraceuticals"
+            element={<Navigate to="/science-innovation/nutraceuticals" replace />} />
           
           <Route path="/agriculture" element={<Agriculture />} />
           <Route

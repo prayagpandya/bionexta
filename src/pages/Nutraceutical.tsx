@@ -22,7 +22,7 @@ export function Nutraceutical() {
         description="Bionexta's nutraceutical work focuses on plant-based ingredients, functional nutrition, botanical actives, natural bioactive compounds and nutrition-focused product development." />
       
       <PageHero
-        eyebrow="Life Sciences — Nutraceuticals"
+        eyebrow="Science & Innovation — Nutraceuticals"
         title="Where Nutrition Meets Science."
         intro="Plant-based ingredients and functional nutrition, developed with attention to formulation, evidence and regulatory compliance."
         image={images.botanicals}
@@ -30,7 +30,7 @@ export function Nutraceutical() {
         tint="earth"
         crumbs={[
         { label: 'Home', to: '/' },
-        { label: 'Life Sciences', to: '/life-sciences' },
+        { label: 'Science & Innovation', to: '/science-innovation' },
         { label: 'Nutraceuticals' }]
         } />
       

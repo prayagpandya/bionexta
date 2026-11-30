@@ -1,5 +1,5 @@
 export const contactData = {
-  companyName: 'Bionexta Life Sciences LLP',
+  companyName: 'Bionexta | GROVA VENTURES LLP',
   descriptor: 'Science • Nature • Innovation • Wellness',
   phones: ['7558344453', '9725560006'],
   whatsapp: '7558344453',

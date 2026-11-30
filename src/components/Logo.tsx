@@ -17,11 +17,11 @@ export function Logo({
         'group inline-flex items-center gap-3 transition-opacity duration-200 ease-premium hover:opacity-85',
         className
       )}
-      aria-label="Bionexta Life Sciences LLP — Home">
+      aria-label="Bionexta | GROVA VENTURES LLP — Home">
       <span className={twMerge('shrink-0', tone === 'light' && 'bg-white/95 p-1')}>
         <img
           src={logoAsset}
-          alt="Bionexta Life Sciences LLP Logo"
+          alt="Bionexta logo"
           className={twMerge(
             'h-9 w-auto max-w-[130px] object-contain sm:h-11',
             tone === 'light' ? 'lg:h-14' : 'lg:h-[50px]'
@@ -43,7 +43,7 @@ export function Logo({
             tone === 'dark' ? 'text-warmgrey' : 'text-sage'
           )}>
           
-          Life Sciences LLP
+          GROVA VENTURES LLP
         </span>
       </span>
     </Link>);

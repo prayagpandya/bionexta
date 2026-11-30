@@ -22,7 +22,7 @@ export function Pharmaceutical() {
         description="Bionexta's pharmaceutical focus covers development, sourcing, distribution and collaboration of quality-focused pharmaceutical solutions, subject to applicable regulatory requirements." />
       
       <PageHero
-        eyebrow="Life Sciences — Pharmaceutical"
+        eyebrow="Science & Innovation — Pharmaceutical"
         title="Pharmaceutical Innovation With a Scientific Foundation."
         intro="Development, sourcing, distribution or collaboration of quality-focused pharmaceutical solutions, subject to applicable regulatory requirements."
         image={images.pharma}
@@ -30,7 +30,7 @@ export function Pharmaceutical() {
         tint="teal"
         crumbs={[
         { label: 'Home', to: '/' },
-        { label: 'Life Sciences', to: '/life-sciences' },
+        { label: 'Science & Innovation', to: '/science-innovation' },
         { label: 'Pharmaceutical' }]
         } />
       
@@ -53,7 +53,7 @@ export function Pharmaceutical() {
               'Research collaborations',
               'Quality-focused sourcing',
               'Healthcare innovation',
-              'Life-science partnerships']
+              'Scientific partnerships']
               } />
             
           </div>

@@ -23,13 +23,13 @@ export function About() {
   return (
     <>
       <Seo
-        title="About Bionexta Life Sciences LLP | Diversified Life Science & Sustainable Innovation"
-        description="Bionexta Life Sciences LLP is a diversified life-science and sustainable innovation company working across biotechnology, agriculture, pharmaceutical, nutraceutical, agri-tech, environmental initiatives and wellness experiences." />
+        title="About Bionexta | GROVA VENTURES LLP | Science & Sustainable Innovation"
+        description="Bionexta | GROVA VENTURES LLP is a diversified science and sustainable innovation company working across biotechnology, agriculture, pharmaceutical, nutraceutical, agri-tech, environmental initiatives and wellness experiences." />
       
       <PageHero
         eyebrow={taglines.innovating}
-        title="About Bionexta Life Sciences LLP"
-        intro="A diversified life-science and sustainable innovation company working where biology, agriculture, technology and human wellbeing meet."
+        title="About Bionexta | GROVA VENTURES LLP"
+        intro="A diversified science and sustainable innovation company working where biology, agriculture, technology and human wellbeing meet."
         image={images.sustainability}
         imageAlt="Aerial view of an agroforestry landscape with young trees intercropped between green fields"
         crumbs={[{ label: 'Home', to: '/' }, { label: 'About' }]} />

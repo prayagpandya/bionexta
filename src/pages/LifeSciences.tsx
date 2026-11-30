@@ -12,17 +12,17 @@ export function LifeSciences() {
   return (
     <>
       <Seo
-        title="Life Sciences | Biotechnology, Pharmaceutical & Nutraceutical — Bionexta"
-        description="Bionexta's life-science work spans agricultural biotechnology, quality-focused pharmaceutical collaboration and nutraceutical formulation built on plant-based and botanical ingredients." />
+        title="Science & Innovation | Biotechnology, Pharmaceutical & Nutraceutical — Bionexta"
+        description="Bionexta's scientific work spans agricultural biotechnology, quality-focused pharmaceutical collaboration and nutraceutical formulation built on plant-based and botanical ingredients." />
       
       <PageHero
-        eyebrow="Life Sciences"
+        eyebrow="Science & Innovation"
         title="The Science Beneath Everything We Do."
         intro="Biotechnology, pharmaceutical and nutraceutical work form the scientific foundation of the Bionexta ecosystem — and the reason our agriculture, technology and wellness divisions can work together."
         image={images.lab}
         imageAlt="Plant tissue-culture vessels with green seedlings on laboratory shelving"
         tint="teal"
-        crumbs={[{ label: 'Home', to: '/' }, { label: 'Life Sciences' }]} />
+        crumbs={[{ label: 'Home', to: '/' }, { label: 'Science & Innovation' }]} />
       
 
       <Section className="bg-ivory">
@@ -36,21 +36,21 @@ export function LifeSciences() {
             meta="Plant & Microbial Science"
             title="Biotechnology"
             text="Agricultural biotechnology, bio-input development and plant health solutions for biological agriculture."
-            to="/life-sciences/biotechnology"
+            to="/science-innovation/biotechnology"
             image={images.lab} />
           
           <DivisionCard
             meta="Healthcare"
             title="Pharmaceutical"
             text="Quality-focused pharmaceutical solutions, formulation development and research collaboration within applicable regulatory requirements."
-            to="/life-sciences/pharmaceutical"
+            to="/science-innovation/pharmaceutical"
             image={images.pharma} />
           
           <DivisionCard
             meta="Functional Nutrition"
             title="Nutraceuticals"
             text="Plant-based ingredients, botanical actives and nutrition-focused product development."
-            to="/life-sciences/nutraceuticals"
+            to="/science-innovation/nutraceuticals"
             image={images.botanicals} />
           
         </div>
@@ -76,7 +76,7 @@ export function LifeSciences() {
 
       <Section className="bg-mist">
         <Callout tone="compliance">
-          All life-science activities described on this website operate within
+          All scientific activities described on this website operate within
           applicable regulatory, manufacturing, quality and safety requirements.
           No certifications, approvals, clinical claims, product names or
           manufacturing facilities are asserted here.

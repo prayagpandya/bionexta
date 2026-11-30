@@ -20,11 +20,11 @@ export const images = {
 };
 
 export const taglines = {
-  primary: 'Science Meets Agriculture. Innovation Meets Life.',
+  primary: 'Science Meets Agriculture. Innovation Shapes the Future.',
   supporting: 'From Lab to Land. From Farm to Wellness.',
-  landscapes: 'From Life Sciences to Living Landscapes.',
+  landscapes: 'From Science to Living Landscapes.',
   innovating:
-  'Innovating Life. Growing Sustainably. Creating Better Futures.'
+  'Innovating Science. Growing Sustainably. Creating Better Futures.'
 };
 
 export type EcosystemGroup = {
@@ -37,14 +37,14 @@ export type EcosystemGroup = {
 
 export const ecosystem: EcosystemGroup[] = [
 {
-  id: 'life-science',
-  category: 'Life Science',
+  id: 'science',
+  category: 'Science & Innovation',
   accent: 'forest',
   intro: 'Scientific foundation — biology, formulation and research.',
   items: [
-  { label: 'Biotechnology', to: '/life-sciences/biotechnology' },
-  { label: 'Pharmaceutical', to: '/life-sciences/pharmaceutical' },
-  { label: 'Nutraceutical', to: '/life-sciences/nutraceuticals' }]
+  { label: 'Biotechnology', to: '/science-innovation/biotechnology' },
+  { label: 'Pharmaceutical', to: '/science-innovation/pharmaceutical' },
+  { label: 'Nutraceutical', to: '/science-innovation/nutraceuticals' }]
 
 },
 {
@@ -218,7 +218,7 @@ export const partnerCategories = [
 },
 {
   title: 'Investors',
-  text: 'Engagement across an integrated life-science and agriculture ecosystem.'
+  text: 'Engagement across an integrated science and agriculture ecosystem.'
 },
 {
   title: 'Wellness & Hospitality Partners',

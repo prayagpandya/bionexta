@@ -42,7 +42,7 @@ export function Hero() {
           className="mt-6 max-w-4xl font-display text-[36px] font-extrabold leading-[1.03] text-ivory sm:text-[56px] lg:text-[70px]">
           
           Science Meets Agriculture.
-          <span className="block text-sage">Innovation Meets Life.</span>
+          <span className="block text-sage">Innovation Shapes the Future.</span>
         </motion.h1>
 
         <motion.div
@@ -52,8 +52,8 @@ export function Hero() {
           className="mt-8 max-w-2xl">
           
           <p className="text-[16px] leading-relaxed text-sage-100 sm:text-[18px]">
-            Bionexta Life Sciences LLP is building an integrated ecosystem
-            connecting life sciences, agriculture, technology, health,
+            Bionexta | GROVA VENTURES LLP is building an integrated ecosystem
+            connecting science, agriculture, technology, health,
             sustainability and rural experiences.
           </p>
           <p className="mt-4 text-[15px] leading-relaxed text-sage-100/80 sm:text-[16px]">

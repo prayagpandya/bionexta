@@ -41,8 +41,8 @@ export function Home() {
   return (
     <>
       <Seo
-        title="Bionexta Life Sciences LLP | Biotechnology, Agriculture, Pharma & Agri Solutions"
-        description="Bionexta Life Sciences LLP integrates biotechnology, agriculture, pharmaceutical and nutraceutical innovation with contract farming, agri solutions, agri-AI, sustainable agriculture, environmental initiatives, wellness retreats and agricultural tourism."
+        title="Bionexta | GROVA VENTURES LLP | Biotechnology, Agriculture, Pharma & Agri Solutions"
+        description="Bionexta | GROVA VENTURES LLP integrates biotechnology, agriculture, pharmaceutical and nutraceutical innovation with contract farming, agri solutions, agri-AI, sustainable agriculture, environmental initiatives, wellness retreats and agricultural tourism."
         keywords={[
         'Biotechnology',
         'Agricultural Biotechnology',
@@ -58,7 +58,7 @@ export function Home() {
         'Environmental Credits',
         'Wellness Retreats',
         'Agricultural Tourism',
-        'Life Science']
+        'Science & Innovation']
         } />
       
       <Hero />
@@ -69,14 +69,14 @@ export function Home() {
           <div>
             <SectionHeading
               eyebrow="Our Vision"
-              title="Building a Better Future Through Life Science & Sustainable Innovation."
+              title="Building a Better Future Through Science & Sustainable Innovation."
               intro="The future of food, health and agriculture will not be decided by any one discipline. It requires collaboration between science, farmers, technology, industry, consumers and the environment." />
             
             <Reveal delay={0.05} className="mt-9 border-l-2 border-botanical pl-6">
               <p className="text-[16.5px] font-medium leading-relaxed text-forest-800">
                 Build a science-driven and sustainable ecosystem that improves
                 agricultural productivity, supports innovation and creates
-                meaningful value across life-science and wellness sectors.
+                meaningful value across scientific and wellness sectors.
               </p>
             </Reveal>
             <Reveal delay={0.1} className="mt-9">
@@ -150,10 +150,10 @@ export function Home() {
         
         <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           <DivisionCard
-            meta="Life Science"
+            meta="Science & Innovation"
             title="Biotechnology"
             text="Plant science, microbial biotechnology and bio-input development for biological agriculture."
-            to="/life-sciences/biotechnology"
+            to="/science-innovation/biotechnology"
             image={images.lab} />
           
           <DivisionCard
@@ -178,10 +178,10 @@ export function Home() {
             image={images.sustainability} />
           
           <DivisionCard
-            meta="Life Science"
+            meta="Science & Innovation"
             title="Nutraceuticals"
             text="Functional nutrition and botanical ingredients developed with formulation and quality focus."
-            to="/life-sciences/nutraceuticals"
+            to="/science-innovation/nutraceuticals"
             image={images.botanicals} />
           
           <DivisionCard

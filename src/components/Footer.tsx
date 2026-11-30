@@ -21,7 +21,7 @@ export function Footer() {
               {contactData.descriptor}
             </p>
             <p className="mt-6 max-w-sm text-[14px] leading-relaxed text-sage-100/85">
-              An integrated ecosystem connecting life sciences, agriculture,
+              An integrated ecosystem connecting science, agriculture,
               technology, health, sustainability and rural experiences.
             </p>
           </div>
@@ -123,7 +123,7 @@ export function Footer() {
         </div>
 
         <div className="mt-14 flex flex-col gap-3 border-t border-ivory/10 pt-7 text-[12.5px] text-sage-100/60 sm:flex-row sm:items-center sm:justify-between">
-          <p>© 2026 Bionexta Life Sciences LLP. All Rights Reserved.</p>
+          <p>© 2026 Bionexta | GROVA VENTURES LLP. All Rights Reserved.</p>
           <p className="font-display uppercase tracking-overline">
             From Lab to Land. From Farm to Wellness.
           </p>

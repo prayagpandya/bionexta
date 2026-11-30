@@ -27,7 +27,7 @@ export function Biotechnology() {
         description="Bionexta's biotechnology work covers agricultural biotechnology, plant science, microbial biotechnology, bio-input development, R&D and biotechnology-driven agricultural innovation." />
       
       <PageHero
-        eyebrow="Life Sciences — Biotechnology"
+        eyebrow="Science & Innovation — Biotechnology"
         title="Biotechnology for a More Sustainable Future."
         intro="Applying plant science, microbial biotechnology and bio-based product development to the practical problems of growing crops well."
         image={images.lab}
@@ -35,7 +35,7 @@ export function Biotechnology() {
         tint="teal"
         crumbs={[
         { label: 'Home', to: '/' },
-        { label: 'Life Sciences', to: '/life-sciences' },
+        { label: 'Science & Innovation', to: '/science-innovation' },
         { label: 'Biotechnology' }]
         } />
       

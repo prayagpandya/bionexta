@@ -11,25 +11,24 @@ export type NavItem = {
 };
 
 export const navigation: NavItem[] = [
-{ label: 'Home', to: '/' },
 { label: 'About Bionexta', to: '/about' },
 {
-  label: 'Life Sciences',
-  to: '/life-sciences',
+  label: 'Science & Innovation',
+  to: '/science-innovation',
   children: [
   {
     label: 'Biotechnology',
-    to: '/life-sciences/biotechnology',
+    to: '/science-innovation/biotechnology',
     blurb: 'Plant science, microbial biotechnology and bio-inputs.'
   },
   {
     label: 'Pharmaceutical',
-    to: '/life-sciences/pharmaceutical',
+    to: '/science-innovation/pharmaceutical',
     blurb: 'Quality-focused healthcare solutions and collaborations.'
   },
   {
     label: 'Nutraceuticals',
-    to: '/life-sciences/nutraceuticals',
+    to: '/science-innovation/nutraceuticals',
     blurb: 'Functional nutrition and botanical ingredients.'
   }]
 
@@ -103,10 +102,10 @@ export const navigation: NavItem[] = [
 
 
 export const footerDivisions: NavChild[] = [
-{ label: 'Biotechnology', to: '/life-sciences/biotechnology' },
+{ label: 'Biotechnology', to: '/science-innovation/biotechnology' },
 { label: 'Agriculture', to: '/agriculture' },
-{ label: 'Pharma', to: '/life-sciences/pharmaceutical' },
-{ label: 'Nutraceuticals', to: '/life-sciences/nutraceuticals' },
+{ label: 'Pharma', to: '/science-innovation/pharmaceutical' },
+{ label: 'Nutraceuticals', to: '/science-innovation/nutraceuticals' },
 { label: 'Agri Solutions', to: '/agriculture/agri-solutions' },
 { label: 'Contract Farming', to: '/agriculture/contract-farming' },
 { label: 'Agri Production', to: '/agriculture/agri-production' },

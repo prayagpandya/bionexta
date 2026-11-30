@@ -36,7 +36,7 @@ const packages = [
 
 },
 {
-  name: '7-Day Life & Nature Retreat',
+  name: '7-Day Wellness & Nature Retreat',
   duration: '7 days / 6 nights',
   includes: [
   'A deeper experience combining nature',
